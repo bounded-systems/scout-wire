@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0 — 2026-08-21
+
+### Minor
+
+- Relicense from PolyForm-Noncommercial-1.0.0 to MIT. Versions up to and including 0.3.0 stay under PolyForm. No API change.
+
 ## 0.3.0 — 2026-07-22
 
 ### Minor
